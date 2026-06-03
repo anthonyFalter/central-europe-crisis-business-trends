@@ -28,7 +28,7 @@ This repository contains a preprocessing pipeline for the `Facebook Business Act
 2. Install required packages:
 
 ```bash
-pip install pandas numpy
+pip install pandas numpy matplotlib seaborn
 ```
 
 ## How to Use
